@@ -7,6 +7,16 @@ To access that version of the code locally
 
     git checkout tags/camel3xPhase1 -b camel3xPhase1Branch
 
+### Building the application
+From a terminal the application can be built:
+
+	mvn clean install
+
+### Running the application
+From a terminal the application can be run:
+
+    mvn camel:run
+
 ## Outline of changes 
 ### Change the Camel version in the pom
 Change the Camel version from
