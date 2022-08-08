@@ -1,6 +1,11 @@
 # Major Highlights for Camel Migration (Phase 1)
 The [Apache Camel migration guide](https://camel.apache.org/manual/camel-3-migration-guide.html) is being used to start things off.
 
+This phase will:
+- Migrate the Camel application from 2.24.x to Camel 3.14.x.
+   - 3.14.x is the last LTS prior to some major changes in 3.15
+   - it holds off on dealing with the JDK and Java-Config changes
+
 ## Access to this version of the migration
 The branch `camel3xPhase1` will contain the Camel 3.x version of the application after phase 1 is completed
 To access that version of the code locally
