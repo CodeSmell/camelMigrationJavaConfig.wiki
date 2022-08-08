@@ -42,7 +42,7 @@ Here are some run-time errors
          .log(LoggingLevel.INFO, "Finished splitting X12 File into ${exchangeProperty.total.tx.sets} documents")
 
 - the `getMessage` method on the `Exchange` is the preferred approach to accessing the headers, body and other data over `getIn` and `getOut`
-  -- Note: the `getOut` method was deprecated. The `getIn` was not. Since these methods return a `Message` this sample application was updated to use `getMessage` instead of `getIn`
+   - Note: the `getOut` method was deprecated. The `getIn` was not. Since these methods return a `Message` this sample application was updated to use `getMessage` instead of `getIn`
 
 ### Getting the tests running again
 - the `DefaultExchange` was imported from `import org.apache.camel.impl`. That needs to be changed to `org.apache.camel.support`
@@ -88,4 +88,4 @@ Here are some run-time errors
           });
 
 - There were issues with using `AdviceWidth` when trying to intercept and mock an endpoint from `onException`
-  -- solved it by creating a separate route to write the parser error file which could be intercepted 
+   - solved it by creating a separate route to write the parser error file which could be intercepted 
