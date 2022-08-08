@@ -19,7 +19,7 @@ To
 
 The majority of the errors will be in compiling the unit tests
 
-![Issues](Camel2to3issues.png)
+![Issues](https://github.com/CodeSmell/camelMigrationJavaConfig/blob/main/Camel2to3issues.png)
 
 Here are some run-time errors
 
