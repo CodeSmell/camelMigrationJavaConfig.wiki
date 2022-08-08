@@ -1,13 +1,18 @@
 # The Migration Plan
 - (**Starting point**) A Camel 2.24.x application
+   - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Camel-2.x-starting-application)
 - (**Phase 1**) Migrate the Camel application from 2.24.x to Camel 3.14.x.
+  - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Migrating-to-Camel-3.x-(Phase-1))
   - this moves the application to the current LTS (prior to major changes in 3.15)
   - it holds off on dealing with the JDK and Java-Config changes
 - (**Phase 2**) Migrate the application from 3.14.0 to Camel 3.18.0
+  - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Migrating-to-Camel-3.x-(Phase-2))
   - move to the latest LTS
   - move to JDK 17
   - evaluate options with Java-Config removal
 - (**Phase 3**) Migrate the testing in the application from jUnit 4 to jUnit 5
+  - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Migrating-to-Camel-3.x-(Phase-3))
   - remove need for deprecated Camel testing
 - (**Phase 4**) Migrate the application to use Spring Boot
+  - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Migrating-to-Camel-3.x-(Phase-4))
   - replace Camel Main w/ Spring Boot
