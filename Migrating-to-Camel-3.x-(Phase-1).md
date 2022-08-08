@@ -7,6 +7,7 @@ To access that version of the code locally
 
     git checkout tags/camel3xPhase1 -b camel3xPhase1Branch
 
+## Outline of changes 
 ### Change the Camel version in the pom
 Change the Camel version from
 
