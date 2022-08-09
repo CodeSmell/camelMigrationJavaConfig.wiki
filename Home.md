@@ -1,6 +1,9 @@
 # The Migration Plan
 - (**Starting point**) A Camel 2.24.x application
    - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Camel-2.x-starting-application)
+   - a small Camel 2.24.x application
+   - using Spring 5.x
+   - using JDK 8
 - (**Phase 1**) Migrate the Camel application from 2.24.x to Camel 3.14.x.
   - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Migrating-to-Camel-3.x-(Phase-1))
   - this moves the application to the current LTS (prior to major changes in 3.15)
@@ -15,4 +18,6 @@
   - remove need for deprecated Camel testing
 - (**Phase 4**) Migrate the application to use Spring Boot
   - [overview page](https://github.com/CodeSmell/camelMigrationJavaConfig/wiki/Migrating-to-Camel-3.x-(Phase-4))
-  - replace Camel Main w/ Spring Boot
+  - a small Camel 3.18.x application
+  - using Spring Boot 2.6.x
+  - using JDK 17
